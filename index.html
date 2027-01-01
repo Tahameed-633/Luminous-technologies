@@ -4,6 +4,7 @@
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <meta charset="UTF-8">
         <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
         <title>Luminous Technologies</title>
     </head>
     <body>
@@ -12,8 +13,9 @@
                 <h2>Luminous</h2>
                 <span>Technologies</span>
             </div>
-
-            <nav class="nav-links">
+            
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+<nav class="nav-links" id="nav-links">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
@@ -21,15 +23,17 @@
                     <li><a href="services.html">Services</a></li>
                     <li><a href="equipments.html">Equipments</a></li>
                     <li><a href="projects.html">Projects</a></li>
+                    
+                   
                 </ul>
             </nav>
-            <a href="contact.html" class="quote-btn">Get a Quote</a>
+          <a href="contact.html" class="quote-btn">Get a Quote</a>
         </header>
        
         <main>
              <section id="hero-section" class="hero">
             <div class="hero-content">
-                <h1>POWERING CONSTRUCTION<br>WITH PRECISION</h1>
+                <h1 id="hero-title">POWERING CONSTRUCTION<br>WITH PRECISION</h1>
                 <p><em>Your trusted partner for heavy equipment rental and sales services</em></p>
                 <div class="hero-btn">
                     <a href="services.html" class="services-btn">Our Services</a>
