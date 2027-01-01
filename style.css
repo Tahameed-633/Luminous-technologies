@@ -24,7 +24,7 @@
     font-size:11px;
     letter-spacing:3px;
 }
-.nav-links{
+.nav-links ul{
     display:flex;
     list-style:none;
     gap:30px;
@@ -46,7 +46,10 @@
     padding:12px 22px;
     text-decoration:none;
 }
-quote-btn:hover{
+.menu-toggle {
+    display: none;
+}
+.quote-btn:hover{
      transform:translateY(-2px);
      background-color: #D97706;
 }
@@ -116,7 +119,7 @@ color:#0F172A;
 .about-content{
     flex:1;
 }
-about-content h2{
+.about-content h2{
     color: #0F172A;
     font-size:38px;
     margin-bottom:30px;
@@ -520,23 +523,73 @@ about-content h2{
 .equipment-btn:hover {
     background-color: #D97706;
 }
+img { max-width: 100%; }
 
 @media (max-width: 992px) {
-
-    .equipment-container {
-        grid-template-columns: repeat(2, 1fr);
+    .navbar { padding: 16px 20px; flex-wrap: wrap; gap: 12px; }
+    .logo { margin-right: auto; }
+    .quote-btn { order: 1; padding: 10px 14px; font-size: 14px; }
+    .menu-toggle {
+        display: block; order: 2; background: none; border: none;
+        color: white; font-size: 28px; width: 44px; height: 44px; cursor: pointer;
     }
+    .nav-links { display: none; order: 3; width: 100%; }
+    .nav-links.open { display: block; }
+    .nav-links ul { flex-direction: column; gap: 0; }
+    .nav-links a { display: block; padding: 12px 0; border-top: 1px solid #334155; }
 
+    .service-container,
+    .equipment-container,
+    .project-container,
+    .footer-container { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .about { flex-direction: column; gap: 30px; }
+    .about-img { width: 100%; }
 }
 
 @media (max-width: 600px) {
-
-    .equipments {
+    .hero { 
+        min-height: 500px; 
         padding: 60px 20px;
     }
+    .hero-content h1 { 
+        font-size: 32px; 
+        min-height: 2.4em; 
+    }
+    .hero-content p { 
+        font-size: 17px; 
+        line-height: 1.5; 
+    }
+    .hero-btn { 
+        flex-direction: column; 
+        text-align: center; gap: 12px; 
+    }
 
-    .equipment-container {
+    .about, .services, .contact, .projects, .equipments { 
+        padding: 50px 20px; 
+    }
+    .service-container,
+    .equipment-container,
+    .project-container,
+    .footer-container {
         grid-template-columns: 1fr;
+    }
+
+    .contact-info, .contact-item, .contact-form {
+        padding: 24px;
+    }
+    .contact-item { overflow-wrap: anywhere; }
+    .contact-form h3 { 
+        font-size: 24px; padding: 6px;
+    }
+    .footer { 
+        padding: 40px 20px 20px; 
     }
 }
 
+.contact-form input,
+.contact-form textarea { 
+    width: 100%; 
+}
