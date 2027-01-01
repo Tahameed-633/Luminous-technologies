@@ -523,17 +523,33 @@ color:#0F172A;
 .equipment-btn:hover {
     background-color: #D97706;
 }
-img { max-width: 100%; }
+img { 
+    max-width: 100%; 
+}
 
 @media (max-width: 992px) {
-    .navbar { padding: 16px 20px; flex-wrap: wrap; gap: 12px; }
-    .logo { margin-right: auto; }
-    .quote-btn { order: 1; padding: 10px 14px; font-size: 14px; }
+    .navbar { 
+        padding: 16px 20px; 
+        flex-wrap: wrap; 
+        gap: 12px; 
+    }
+    .logo { 
+        margin-right: auto; 
+    }
+    .quote-btn { 
+        order: 1; 
+        padding: 10px 14px; 
+        font-size: 14px; 
+    }
     .menu-toggle {
         display: block; order: 2; background: none; border: none;
         color: white; font-size: 28px; width: 44px; height: 44px; cursor: pointer;
     }
-    .nav-links { display: none; order: 3; width: 100%; }
+    .nav-links { 
+        display: none; 
+        order: 3; 
+        width: 100%;
+    }
     .nav-links.open { display: block; }
     .nav-links ul { flex-direction: column; gap: 0; }
     .nav-links a { display: block; padding: 12px 0; border-top: 1px solid #334155; }
@@ -541,31 +557,32 @@ img { max-width: 100%; }
     .service-container,
     .equipment-container,
     .project-container,
-    .footer-container { grid-template-columns: repeat(2, 1fr); }
+    .footer-container { 
+        grid-template-columns: repeat(2, 1fr); 
+    }
 }
 
 @media (max-width: 768px) {
     .about { flex-direction: column; gap: 30px; }
-    .about-img { width: 100%; }
+    .about-img { 
+        width: 100%; 
+    }
 }
 
 @media (max-width: 600px) {
     .hero { 
-        min-height: 500px; 
-        padding: 60px 20px;
-    }
+        min-height: 500px; padding: 60px 20px;
+     }
     .hero-content h1 { 
-        font-size: 32px; 
-        min-height: 2.4em; 
-    }
+        font-size: 32px; min-height: 2.4em;
+     }
     .hero-content p { 
-        font-size: 17px; 
-        line-height: 1.5; 
-    }
+        font-size: 17px; line-height: 1.5;
+     }
     .hero-btn { 
         flex-direction: column; 
-        text-align: center; gap: 12px; 
-    }
+        text-align: center; gap: 12px;
+     }
 
     .about, .services, .contact, .projects, .equipments { 
         padding: 50px 20px; 
@@ -573,23 +590,25 @@ img { max-width: 100%; }
     .service-container,
     .equipment-container,
     .project-container,
-    .footer-container {
+    .footer-container { 
         grid-template-columns: 1fr;
-    }
+     }
 
     .contact-info, .contact-item, .contact-form {
-        padding: 24px;
+         padding: 24px; 
+        }
+    .contact-item { 
+        overflow-wrap: anywhere; 
     }
-    .contact-item { overflow-wrap: anywhere; }
     .contact-form h3 { 
-        font-size: 24px; padding: 6px;
+        font-size: 24px; padding: 6px; 
     }
     .footer { 
-        padding: 40px 20px 20px; 
-    }
+        padding: 40px 20px 20px;
+     }
 }
 
 .contact-form input,
-.contact-form textarea { 
-    width: 100%; 
-}
+.contact-form textarea {
+     width: 100%; 
+    }
